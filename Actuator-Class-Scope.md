@@ -1,1 +1,0 @@
-This document outlines the scope of functionality of the actuator class
