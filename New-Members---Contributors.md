@@ -1,0 +1,2 @@
+Howdy!
+I'm gonna try to fill out some helpful resources here in the future, but if I don't message me on Slack and I'd be happy to help you with getting the software set up as well as how to use GitHub!
