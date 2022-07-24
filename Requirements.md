@@ -1,4 +1,6 @@
-# Requirements
+# Why these matter
+In previous development, we constantly got sidetracked by features that, while interesting and useful, were not the most important piece of code to get functioning. All tickets will be directly linked to one of these requirements to make sure that no additional / unnecessary features are worked on 
+# Actuator Class Requirements
 |#|Requirement|Requirement Justification|Validation|Validation Justification|
 |---|---|---|---|---|
 |1|The actuator class shall be able to update the speed of the actuator motor|The actuator class is how the software will interact with the physical hardware, and moving the actuator is a key functionality|Upon being given a speed, the actuator class is able to move the actuator motor at that speed||
