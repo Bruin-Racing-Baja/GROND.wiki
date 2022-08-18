@@ -1,5 +1,7 @@
 # Why these matter
 In previous development, we constantly got sidetracked by features that, while interesting and useful, were not the most important piece of code to get functioning. All tickets will be directly linked to one of these requirements to make sure that no additional / unnecessary features are worked on 
+
+Currently, any requirement with an * is a near-future plan, but is unnecessary for logging-lite implementation.
 # Actuator Class Requirements
 | #  | Requirement                                                                                                            | Requirement Justification                                                                                                                                                                                        | Validation                                              | Validation Justification |
 |----|------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|--------------------------|
